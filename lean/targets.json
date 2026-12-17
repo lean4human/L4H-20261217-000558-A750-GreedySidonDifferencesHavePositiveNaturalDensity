@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000558-A750-GreedySidonDifferencesHavePositiveNaturalDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9508db9966e325ff7cbfb7186fbca0145b7d5971716ca98da1961194311713a3",
+      "source": {
+        "revision": "f55093a2d93953071982274be59d4ca572b169ee",
+        "path": "README.md",
+        "sha256": "53e4c8fa8c188ea56b24224d416e7ce43d960d6bbd371bd52cd95dca1212bb98",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed p. 53 (PDF p. 49), opening paragraph, the question “Do the differences have positive density?” The recurrence and the positive-difference counting convention are on printed p. 52 (PDF p. 48).",
+        "prior_credit": "Erdős and Graham posed the density question. Formal Conjectures records the positive natural density interpretation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D=\\{a_j-a_i:1\\le i<j\\}$ be the set of positive differences of terms of the greedy Sidon sequence. Does $D$ have positive natural density? That is, is there a real $\\delta>0$ such that\n\n$$\\lim_{N\\to\\infty}\\frac{\\bigl|D\\cap\\{1,\\ldots,N\\}\\bigr|}{N}=\\delta\\,?$$",
+          "title": "Erdős Problem 340, Part III — Positive density of greedy Sidon differences",
+          "value": "The target makes convergence of the proportion and strict positivity of its limit explicit."
+        },
+        "zh": {
+          "statement": "记 $D=\\{a_j-a_i:1\\le i<j\\}$ 为贪心 Sidon 序列各项的正差所成的集合。$D$ 的自然密度是否存在且为正？也就是说，是否存在实数 $\\delta>0$，使\n\n$$\\lim_{N\\to\\infty}\\frac{\\bigl|D\\cap\\{1,\\ldots,N\\}\\bigr|}{N}=\\delta\\,?$$",
+          "title": "Erdős 问题 340 第三部分：贪心 Sidon 序列的正差集是否具有正密度？",
+          "value": "形式化目标明确要求正差所占比例收敛，且极限严格为正。"
+        }
+      }
+    }
+  }
 }
